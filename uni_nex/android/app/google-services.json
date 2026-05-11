@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "930718961108",
+    "project_id": "uni-nex",
+    "storage_bucket": "uni-nex.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930718961108:android:40d4f5721a66b39644da41",
+        "android_client_info": {
+          "package_name": "com.example.uni_nex"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "930718961108-5ciecsjemc8oa4dpb6ttsahgevkb5maf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.uni_nex",
+            "certificate_hash": "535f13df271fa8c8eddd817fddf383beec0bca14"
+          }
+        },
+        {
+          "client_id": "930718961108-msdqpj30013ps3cegd64tknu60a78vfv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9VeA0PgBOt_bM4vIHi0nMFodWVblkQdQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "930718961108-msdqpj30013ps3cegd64tknu60a78vfv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
